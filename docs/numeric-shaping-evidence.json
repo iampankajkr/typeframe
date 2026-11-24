@@ -1,0 +1,1199 @@
+[
+  {
+    "font": "Inter",
+    "file": "fonts/inter-0.woff2",
+    "advertisedTabular": true,
+    "shapedSamples": [
+      {
+        "weight": 100.0,
+        "tnumWidths": [
+          1320,
+          1320,
+          1320,
+          1320,
+          1320,
+          1320,
+          1320,
+          1320,
+          1320,
+          1320
+        ],
+        "equal": true
+      },
+      {
+        "weight": 500,
+        "tnumWidths": [
+          1327,
+          1327,
+          1327,
+          1327,
+          1327,
+          1327,
+          1327,
+          1327,
+          1327,
+          1327
+        ],
+        "equal": true
+      },
+      {
+        "weight": 900.0,
+        "tnumWidths": [
+          1320,
+          1320,
+          1320,
+          1320,
+          1320,
+          1320,
+          1320,
+          1320,
+          1320,
+          1320
+        ],
+        "equal": true
+      }
+    ]
+  },
+  {
+    "font": "Manrope",
+    "file": "fonts/manrope-0.woff2",
+    "advertisedTabular": true,
+    "shapedSamples": [
+      {
+        "weight": 200.0,
+        "tnumWidths": [
+          1240,
+          1240,
+          1240,
+          1240,
+          1240,
+          1240,
+          1240,
+          1240,
+          1240,
+          1240
+        ],
+        "equal": true
+      },
+      {
+        "weight": 500,
+        "tnumWidths": [
+          1240,
+          1240,
+          1240,
+          1240,
+          1240,
+          1240,
+          1240,
+          1240,
+          1240,
+          1240
+        ],
+        "equal": true
+      },
+      {
+        "weight": 800.0,
+        "tnumWidths": [
+          1240,
+          1240,
+          1240,
+          1240,
+          1240,
+          1240,
+          1240,
+          1240,
+          1240,
+          1240
+        ],
+        "equal": true
+      }
+    ]
+  },
+  {
+    "font": "DM Sans",
+    "file": "fonts/dmsans-0.woff2",
+    "advertisedTabular": false,
+    "shapedSamples": [
+      {
+        "weight": 100.0,
+        "tnumWidths": [
+          620,
+          262,
+          567,
+          562,
+          544,
+          573,
+          596,
+          524,
+          560,
+          595
+        ],
+        "equal": false
+      },
+      {
+        "weight": 500,
+        "tnumWidths": [
+          663,
+          360,
+          591,
+          604,
+          629,
+          611,
+          627,
+          540,
+          613,
+          628
+        ],
+        "equal": false
+      },
+      {
+        "weight": 1000.0,
+        "tnumWidths": [
+          694,
+          442,
+          600,
+          632,
+          693,
+          635,
+          643,
+          549,
+          654,
+          644
+        ],
+        "equal": false
+      }
+    ]
+  },
+  {
+    "font": "IBM Plex Sans",
+    "file": "fonts/ibmplexsans-0.woff2",
+    "advertisedTabular": true,
+    "shapedSamples": [
+      {
+        "weight": 100.0,
+        "tnumWidths": [
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600
+        ],
+        "equal": true
+      },
+      {
+        "weight": 500,
+        "tnumWidths": [
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600
+        ],
+        "equal": true
+      },
+      {
+        "weight": 700.0,
+        "tnumWidths": [
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600
+        ],
+        "equal": true
+      }
+    ]
+  },
+  {
+    "font": "Source Sans 3",
+    "file": "fonts/sourcesans3-0.woff2",
+    "advertisedTabular": true,
+    "shapedSamples": [
+      {
+        "weight": 200.0,
+        "tnumWidths": [
+          472,
+          472,
+          472,
+          472,
+          472,
+          472,
+          472,
+          472,
+          472,
+          472
+        ],
+        "equal": true
+      },
+      {
+        "weight": 500,
+        "tnumWidths": [
+          505,
+          505,
+          505,
+          505,
+          505,
+          505,
+          505,
+          505,
+          505,
+          505
+        ],
+        "equal": true
+      },
+      {
+        "weight": 900.0,
+        "tnumWidths": [
+          540,
+          540,
+          540,
+          540,
+          540,
+          540,
+          540,
+          540,
+          540,
+          540
+        ],
+        "equal": true
+      }
+    ]
+  },
+  {
+    "font": "Public Sans",
+    "file": "fonts/publicsans-0.woff2",
+    "advertisedTabular": true,
+    "shapedSamples": [
+      {
+        "weight": 100.0,
+        "tnumWidths": [
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400
+        ],
+        "equal": true
+      },
+      {
+        "weight": 500,
+        "tnumWidths": [
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400
+        ],
+        "equal": true
+      },
+      {
+        "weight": 900.0,
+        "tnumWidths": [
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400,
+          1400
+        ],
+        "equal": true
+      }
+    ]
+  },
+  {
+    "font": "Work Sans",
+    "file": "fonts/worksans-0.woff2",
+    "advertisedTabular": true,
+    "shapedSamples": [
+      {
+        "weight": 100.0,
+        "tnumWidths": [
+          604,
+          604,
+          604,
+          604,
+          604,
+          604,
+          604,
+          604,
+          604,
+          604
+        ],
+        "equal": true
+      },
+      {
+        "weight": 500,
+        "tnumWidths": [
+          604,
+          604,
+          604,
+          604,
+          604,
+          604,
+          604,
+          604,
+          604,
+          604
+        ],
+        "equal": true
+      },
+      {
+        "weight": 900.0,
+        "tnumWidths": [
+          604,
+          604,
+          604,
+          604,
+          604,
+          604,
+          604,
+          604,
+          604,
+          604
+        ],
+        "equal": true
+      }
+    ]
+  },
+  {
+    "font": "Outfit",
+    "file": "fonts/outfit-0.woff2",
+    "advertisedTabular": true,
+    "shapedSamples": [
+      {
+        "weight": 100.0,
+        "tnumWidths": [
+          590,
+          590,
+          590,
+          590,
+          590,
+          590,
+          590,
+          590,
+          590,
+          590
+        ],
+        "equal": true
+      },
+      {
+        "weight": 500,
+        "tnumWidths": [
+          590,
+          590,
+          590,
+          590,
+          590,
+          590,
+          590,
+          590,
+          590,
+          590
+        ],
+        "equal": true
+      },
+      {
+        "weight": 900.0,
+        "tnumWidths": [
+          590,
+          590,
+          590,
+          590,
+          590,
+          590,
+          590,
+          590,
+          590,
+          590
+        ],
+        "equal": true
+      }
+    ]
+  },
+  {
+    "font": "Urbanist",
+    "file": "fonts/urbanist-0.woff2",
+    "advertisedTabular": false,
+    "shapedSamples": [
+      {
+        "weight": 100.0,
+        "tnumWidths": [
+          1178,
+          430,
+          1048,
+          952,
+          1040,
+          1074,
+          1060,
+          1046,
+          1024,
+          1020
+        ],
+        "equal": false
+      },
+      {
+        "weight": 500,
+        "tnumWidths": [
+          1196,
+          565,
+          1104,
+          994,
+          1109,
+          1118,
+          1083,
+          1077,
+          1063,
+          1065
+        ],
+        "equal": false
+      },
+      {
+        "weight": 900.0,
+        "tnumWidths": [
+          1218,
+          730,
+          1172,
+          1044,
+          1194,
+          1172,
+          1110,
+          1116,
+          1110,
+          1120
+        ],
+        "equal": false
+      }
+    ]
+  },
+  {
+    "font": "Space Grotesk",
+    "file": "fonts/spacegrotesk-0.woff2",
+    "advertisedTabular": true,
+    "shapedSamples": [
+      {
+        "weight": 300.0,
+        "tnumWidths": [
+          620,
+          620,
+          620,
+          620,
+          620,
+          620,
+          620,
+          620,
+          620,
+          620
+        ],
+        "equal": true
+      },
+      {
+        "weight": 500,
+        "tnumWidths": [
+          620,
+          620,
+          620,
+          620,
+          620,
+          620,
+          620,
+          620,
+          620,
+          620
+        ],
+        "equal": true
+      },
+      {
+        "weight": 700.0,
+        "tnumWidths": [
+          620,
+          620,
+          620,
+          620,
+          620,
+          620,
+          620,
+          620,
+          620,
+          620
+        ],
+        "equal": true
+      }
+    ]
+  },
+  {
+    "font": "Sora",
+    "file": "fonts/sora-0.woff2",
+    "advertisedTabular": true,
+    "shapedSamples": [
+      {
+        "weight": 100.0,
+        "tnumWidths": [
+          676,
+          676,
+          676,
+          676,
+          676,
+          676,
+          676,
+          676,
+          676,
+          676
+        ],
+        "equal": true
+      },
+      {
+        "weight": 500,
+        "tnumWidths": [
+          676,
+          676,
+          676,
+          676,
+          676,
+          676,
+          676,
+          676,
+          676,
+          676
+        ],
+        "equal": true
+      },
+      {
+        "weight": 800.0,
+        "tnumWidths": [
+          676,
+          676,
+          676,
+          676,
+          676,
+          676,
+          676,
+          676,
+          676,
+          676
+        ],
+        "equal": true
+      }
+    ]
+  },
+  {
+    "font": "Plus Jakarta Sans",
+    "file": "fonts/plusjakartasans-0.woff2",
+    "advertisedTabular": true,
+    "shapedSamples": [
+      {
+        "weight": 200.0,
+        "tnumWidths": [
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600
+        ],
+        "equal": true
+      },
+      {
+        "weight": 500,
+        "tnumWidths": [
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600
+        ],
+        "equal": true
+      },
+      {
+        "weight": 800.0,
+        "tnumWidths": [
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600
+        ],
+        "equal": true
+      }
+    ]
+  },
+  {
+    "font": "Literata",
+    "file": "fonts/literata-0.woff2",
+    "advertisedTabular": true,
+    "shapedSamples": [
+      {
+        "weight": 200.0,
+        "tnumWidths": [
+          582,
+          582,
+          582,
+          582,
+          582,
+          582,
+          582,
+          582,
+          582,
+          582
+        ],
+        "equal": true
+      },
+      {
+        "weight": 500,
+        "tnumWidths": [
+          582,
+          582,
+          582,
+          582,
+          582,
+          582,
+          582,
+          582,
+          582,
+          582
+        ],
+        "equal": true
+      },
+      {
+        "weight": 900.0,
+        "tnumWidths": [
+          582,
+          582,
+          582,
+          582,
+          582,
+          582,
+          582,
+          582,
+          582,
+          582
+        ],
+        "equal": true
+      }
+    ]
+  },
+  {
+    "font": "Lora",
+    "file": "fonts/lora-0.woff2",
+    "advertisedTabular": true,
+    "shapedSamples": [
+      {
+        "weight": 400.0,
+        "tnumWidths": [
+          650,
+          650,
+          650,
+          650,
+          650,
+          650,
+          650,
+          650,
+          650,
+          650
+        ],
+        "equal": true
+      },
+      {
+        "weight": 500,
+        "tnumWidths": [
+          650,
+          650,
+          650,
+          650,
+          650,
+          650,
+          650,
+          650,
+          650,
+          650
+        ],
+        "equal": true
+      },
+      {
+        "weight": 700.0,
+        "tnumWidths": [
+          650,
+          650,
+          650,
+          650,
+          650,
+          650,
+          650,
+          650,
+          650,
+          650
+        ],
+        "equal": true
+      }
+    ]
+  },
+  {
+    "font": "Newsreader",
+    "file": "fonts/newsreader-0.woff2",
+    "advertisedTabular": true,
+    "shapedSamples": [
+      {
+        "weight": 200.0,
+        "tnumWidths": [
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100
+        ],
+        "equal": true
+      },
+      {
+        "weight": 500,
+        "tnumWidths": [
+          1140,
+          1140,
+          1140,
+          1140,
+          1140,
+          1140,
+          1140,
+          1140,
+          1140,
+          1140
+        ],
+        "equal": true
+      },
+      {
+        "weight": 800.0,
+        "tnumWidths": [
+          1300,
+          1300,
+          1300,
+          1300,
+          1300,
+          1300,
+          1300,
+          1300,
+          1300,
+          1300
+        ],
+        "equal": true
+      }
+    ]
+  },
+  {
+    "font": "Fraunces",
+    "file": "fonts/fraunces-0.woff2",
+    "advertisedTabular": false,
+    "shapedSamples": [
+      {
+        "weight": 100.0,
+        "tnumWidths": [
+          1193,
+          820,
+          1097,
+          976,
+          1056,
+          1044,
+          1078,
+          926,
+          1019,
+          1093
+        ],
+        "equal": false
+      },
+      {
+        "weight": 500,
+        "tnumWidths": [
+          1327,
+          922,
+          1216,
+          1107,
+          1227,
+          1156,
+          1213,
+          1036,
+          1202,
+          1221
+        ],
+        "equal": false
+      },
+      {
+        "weight": 900.0,
+        "tnumWidths": [
+          1461,
+          1024,
+          1334,
+          1237,
+          1397,
+          1267,
+          1348,
+          1145,
+          1385,
+          1348
+        ],
+        "equal": false
+      }
+    ]
+  },
+  {
+    "font": "Cormorant Garamond",
+    "file": "fonts/cormorantgaramond-0.woff2",
+    "advertisedTabular": true,
+    "shapedSamples": [
+      {
+        "weight": 300.0,
+        "tnumWidths": [
+          491,
+          491,
+          491,
+          491,
+          491,
+          491,
+          491,
+          491,
+          491,
+          491
+        ],
+        "equal": true
+      },
+      {
+        "weight": 500,
+        "tnumWidths": [
+          491,
+          491,
+          491,
+          491,
+          491,
+          491,
+          491,
+          491,
+          491,
+          491
+        ],
+        "equal": true
+      },
+      {
+        "weight": 700.0,
+        "tnumWidths": [
+          491,
+          491,
+          491,
+          491,
+          491,
+          491,
+          491,
+          491,
+          491,
+          491
+        ],
+        "equal": true
+      }
+    ]
+  },
+  {
+    "font": "Instrument Serif",
+    "file": "fonts/instrumentserif-0.woff2",
+    "advertisedTabular": false,
+    "shapedSamples": [
+      {
+        "weight": 400,
+        "tnumWidths": [
+          460,
+          249,
+          404,
+          371,
+          393,
+          382,
+          404,
+          364,
+          433,
+          402
+        ],
+        "equal": false
+      }
+    ]
+  },
+  {
+    "font": "IBM Plex Mono",
+    "file": "fonts/ibmplexmono-0.woff2",
+    "advertisedTabular": true,
+    "shapedSamples": [
+      {
+        "weight": 400,
+        "tnumWidths": [
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600
+        ],
+        "equal": true
+      }
+    ]
+  },
+  {
+    "font": "IBM Plex Mono",
+    "file": "fonts/ibmplexmono-1.woff2",
+    "advertisedTabular": true,
+    "shapedSamples": [
+      {
+        "weight": 500,
+        "tnumWidths": [
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600
+        ],
+        "equal": true
+      }
+    ]
+  },
+  {
+    "font": "IBM Plex Mono",
+    "file": "fonts/ibmplexmono-2.woff2",
+    "advertisedTabular": true,
+    "shapedSamples": [
+      {
+        "weight": 600,
+        "tnumWidths": [
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600
+        ],
+        "equal": true
+      }
+    ]
+  },
+  {
+    "font": "IBM Plex Mono",
+    "file": "fonts/ibmplexmono-3.woff2",
+    "advertisedTabular": true,
+    "shapedSamples": [
+      {
+        "weight": 700,
+        "tnumWidths": [
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600
+        ],
+        "equal": true
+      }
+    ]
+  },
+  {
+    "font": "JetBrains Mono",
+    "file": "fonts/jetbrainsmono-0.woff2",
+    "advertisedTabular": true,
+    "shapedSamples": [
+      {
+        "weight": 100.0,
+        "tnumWidths": [
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600
+        ],
+        "equal": true
+      },
+      {
+        "weight": 500,
+        "tnumWidths": [
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600
+        ],
+        "equal": true
+      },
+      {
+        "weight": 800.0,
+        "tnumWidths": [
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600
+        ],
+        "equal": true
+      }
+    ]
+  },
+  {
+    "font": "DM Mono",
+    "file": "fonts/dmmono-0.woff2",
+    "advertisedTabular": true,
+    "shapedSamples": [
+      {
+        "weight": 400,
+        "tnumWidths": [
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600
+        ],
+        "equal": true
+      }
+    ]
+  },
+  {
+    "font": "DM Mono",
+    "file": "fonts/dmmono-1.woff2",
+    "advertisedTabular": true,
+    "shapedSamples": [
+      {
+        "weight": 500,
+        "tnumWidths": [
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600
+        ],
+        "equal": true
+      }
+    ]
+  },
+  {
+    "font": "Space Mono",
+    "file": "fonts/spacemono-0.woff2",
+    "advertisedTabular": true,
+    "shapedSamples": [
+      {
+        "weight": 400,
+        "tnumWidths": [
+          612,
+          612,
+          612,
+          612,
+          612,
+          612,
+          612,
+          612,
+          612,
+          612
+        ],
+        "equal": true
+      }
+    ]
+  },
+  {
+    "font": "Space Mono",
+    "file": "fonts/spacemono-1.woff2",
+    "advertisedTabular": true,
+    "shapedSamples": [
+      {
+        "weight": 700,
+        "tnumWidths": [
+          612,
+          612,
+          612,
+          612,
+          612,
+          612,
+          612,
+          612,
+          612,
+          612
+        ],
+        "equal": true
+      }
+    ]
+  }
+]

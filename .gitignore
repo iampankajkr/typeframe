@@ -1,0 +1,42 @@
+# Generated build, dependencies and local verification output
+/dist/
+/node_modules/
+/coverage/
+/.vercel/
+/.sites-runtime/
+/.sites-runtime-config.json
+/.superpowers/
+/.agents/
+/.codex/
+/.aws/
+/.library-helpers/
+/import/
+/qa/
+/screenshots/
+/docs/screenshots/
+*.log
+.DS_Store
+
+# Local runtime configuration and credentials; Site identity stays tracked
+/.openai/*
+!/.openai/hosting.json
+.env
+.env.*
+.netrc
+*credentials*.json
+*.pem
+*.key
+
+# Release archives and internal execution/review notes
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+/docs/*checkpoint*.md
+/docs/*review*.md
+/docs/progress.md
+/docs/implementation-plan.md
+/docs/verification.md
+
+# Local implementation plans; product design specifications remain portable
+/docs/superpowers/plans/
