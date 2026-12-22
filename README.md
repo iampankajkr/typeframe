@@ -2,6 +2,8 @@
 
 Typeframe is a browser-based typography workbench. Try free fonts in website and dashboard previews, compare pairings, and export the CSS and font files for your own project.
 
+[Try the live demo](https://typeframe-fonts.vercel.app/)
+
 ![Typeframe's font settings beside a website preview using Newsreader and DM Sans](docs/images/typeframe-workbench.png)
 
 ## Try a pairing
