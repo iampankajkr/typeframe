@@ -2,8 +2,6 @@
 
 Typeframe is a browser-based typography workbench. Try free fonts in website and dashboard previews, compare pairings, and export the CSS and font files for your own project.
 
-[Try the live demo](https://iampankajkr.github.io/typeframe/)
-
 ![Typeframe's font settings beside a website preview using Newsreader and DM Sans](docs/images/typeframe-workbench.png)
 
 ## Try a pairing
@@ -71,9 +69,17 @@ English, French and Spanish character coverage is verified. UI labels remain Eng
 
 ## Checks
 
-`npm test` covers matching, font readiness and retries, saved pairing conflicts, theme state, exports, and build integrity. The [GitHub Pages workflow](.github/workflows/pages.yml) runs the tests before publishing the static build.
+`npm test` covers matching, font readiness and retries, saved pairing conflicts, theme state, exports, and build integrity. The [test workflow](.github/workflows/ci.yml) runs the tests and build on pull requests and on `main`.
 
 The optional `scripts/qa-*.mjs` checks simulate browser behavior with jsdom. On macOS or Linux, install it separately with `npm install --prefix /tmp/typeframe-qa jsdom@29.1.1` using Node.js 24, then run a check such as `node scripts/qa-gallery.mjs`.
+
+## Deploy your own
+
+Import the repository into [Vercel](https://vercel.com/new). `vercel.json` sets the build command and output folder, and no environment variables are needed. Any other static host can serve `dist/` after `npm run build`.
+
+## Contributing
+
+Bug reports, ideas and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Font provenance and licenses
 
